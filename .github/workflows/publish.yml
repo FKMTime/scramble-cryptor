@@ -1,9 +1,13 @@
 name: 'publish'
 
+# The release comes from "version" in src-tauri/tauri.conf.json, not from the pushed tag:
+# bump it first, then tag that commit app-v<version>. Running this again for a version
+# that is already out replaces the files in its release.
 on:
   push:
-    branches:
-      - main
+    tags:
+      - 'app-v*'
+  workflow_dispatch:
 
 jobs:
   publish-tauri:
