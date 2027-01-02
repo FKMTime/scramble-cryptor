@@ -2635,7 +2635,6 @@ name = "scramble-cryptor"
 version = "0.2.0"
 dependencies = [
  "dirs 6.0.0",
- "serde",
  "serde_json",
  "tauri",
  "tauri-build",
